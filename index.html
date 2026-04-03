@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You ❤️</title>
+
+<style>
+body {
+    text-align: center;
+    font-family: Arial;
+    background: linear-gradient(to right, #ff758c, #ff7eb3);
+    color: white;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 24px;
+}
+
+button {
+    padding: 12px 20px;
+    font-size: 18px;
+    margin: 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#yesBtn { background: green; color: white; }
+#noBtn { background: red; color: white; }
+
+img {
+    width: 250px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div id="content">
+    <h1>Hi chubby 😚<br>Do you miss me? 🥺</h1>
+    <img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif">
+    <br>
+    <button id="yesBtn" onclick="yesFlow()">Yes 💖</button>
+    <button id="noBtn" onclick="noFlow()">No 😏</button>
+</div>
+
+<script>
+
+// YES FLOW (direct)
+function yesFlow() {
+    document.getElementById("content").innerHTML = `
+        <h1>Nanum onna miss panren dii 🫂🥺<br>
+        Eppo dha unkita peslam nu irukum 😘<br>
+        But neenga lam rombo busy nga 😑<br><br>
+        Anyways devatha dii nee 🛐👀<br>
+        Love youu lots and lotsss dii 💋🫀</h1>
+
+        <img src="https://media.giphy.com/media/l4FGuhL4U2WyjdkaY/giphy.gif">
+    `;
+}
+
+// NO FLOW
+function noFlow() {
+    document.getElementById("content").innerHTML = `
+        <h1>Don't lie… I know you miss me 😏💖</h1>
+        <img src="https://media.giphy.com/media/1BcfiGlOGXzQ0/giphy.gif">
+        <br>
+        <button onclick="finalYes()">Yes I miss you 🥺</button>
+    `;
+}
+
+// FINAL YES AFTER NO
+function finalYes() {
+    document.getElementById("content").innerHTML = `
+        <h1>I too miss you a lot shree 🫂🥺<br>
+        Missing your voice and your eyes 👀💖<br>
+        Love youu lotsss dii 😘</h1>
+
+        <img src="https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif">
+    `;
+}
+
+</script>
+
+</body>
+</html>
